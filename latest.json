@@ -1,21 +1,21 @@
 {
- "version": "3.0.0",
+ "version": "3.2.0",
  "date": "2027-01-01",
  "files": [
   {
-   "name": "KRAEBE-3.0.0-setup.exe",
-   "url": "https://github.com/stemus117/kraebe/releases/download/v3.0.0/KRAEBE-3.0.0-setup.exe",
-   "sha256": "08bfee3ef42c207fa6b4d8ccb450ac4a43facd712401e1e50f79bfc738099470"
+   "name": "KRAEBE-3.2.0-setup.exe",
+   "url": "https://github.com/stemus117/kraebe/releases/download/v3.2.0/KRAEBE-3.2.0-setup.exe",
+   "sha256": "b0c3641e31d3f43c7eecbc02bca53d4750c8f4de63308c1880fc6955ec0285aa"
   },
   {
-   "name": "KRAEBE-3.0.0-win64.zip",
-   "url": "https://github.com/stemus117/kraebe/releases/download/v3.0.0/KRAEBE-3.0.0-win64.zip",
-   "sha256": "fed55f6ff554acd2082b3042d20dbce36086042247a61666a97478e9d3a0568e"
+   "name": "KRAEBE-3.2.0-win64.zip",
+   "url": "https://github.com/stemus117/kraebe/releases/download/v3.2.0/KRAEBE-3.2.0-win64.zip",
+   "sha256": "a6f87894eb40bbeca6bf65c4d0875222a6fce68c405f92bf182076cb4b1a3d0a"
   },
   {
-   "name": "KRAEBE-3.0.0.apk",
-   "url": "https://github.com/stemus117/kraebe/releases/download/v3.0.0/KRAEBE-3.0.0.apk",
-   "sha256": "e4f3223d4ae581b7c806214165b7ff305cd1332f26e9e285840305054c50473b"
+   "name": "KRAEBE-3.2.0.apk",
+   "url": "https://github.com/stemus117/kraebe/releases/download/v3.2.0/KRAEBE-3.2.0.apk",
+   "sha256": "94443a8fbf1aafbd7d9f9f6a2c1ca6c69b349da49971a23c2ded36d4a32d3b51"
   }
  ]
 }
